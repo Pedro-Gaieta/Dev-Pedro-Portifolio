@@ -1,0 +1,402 @@
+/*Geral Config*/
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.btn-contato button{
+    padding: 10px 40px;
+    font-size: 13px;
+    font-weight: 800;
+    background-color: #23f927;
+    border-radius: 40px;
+    border: none;
+    color: #fff;
+}
+h2{
+    text-align: center;
+    font-size: 2.6rem;
+    margin-top: 30px;
+}
+.verde{
+    color: #23f927;
+}
+.braco{
+    color: #fff;
+}
+
+body{
+    background-color: #000000;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1130px;
+    margin: 0 auto;
+}
+
+/*Cabesalhos*/
+header{
+    padding: 40px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*Menu*/
+
+header a{
+    color: #787777;
+    display: inline-block;
+}
+header a.menu-naber:hover{
+    color: #fff;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+header nav ul{
+    list-style-type: none;
+}
+ header nav.menu-naber ul li{
+    display: inline-block;
+    padding: 0 2rem;
+}
+
+.interface .btn-contato button:hover{
+    box-shadow:0px 0px 6px hsla(134, 100%, 95%, 0.856);
+}
+/*CTM CHAMADA*/
+section.top-do-site{
+    padding: 40px 4%;
+}
+.flex{
+    display: flex;
+}
+section .top-do-site .flex{
+    align-items: center;
+    justify-content: center;
+}
+section .txt-top-site h1{
+    color: #fff;
+    font-size: 50px;
+    line-height: 38px;
+}
+.top-do-site .txt-top-site p{
+    color: #fff;
+    margin: 40px 0;
+    font-size: 1.4rem;
+}
+.top-do-site .txt-top-site a{
+    color: #fff;
+}
+.top-do-site .img-top-site img{
+    position: relative;
+    animation: flutua 2s ease-in-out infinite alternate;
+    width: 100%;
+}
+
+@keyframes flutua {
+    0%{
+        top: 0%;
+    }
+    100%{
+        top: 30px;
+    }
+}
+/*especialidades*/
+.especilidades h2{
+    text-align: center;
+    font-size: 2.6rem;
+    margin: 7rem 0px;
+}
+section.especilidades .flex{
+    gap: 60px;
+    margin: 2rem;
+}
+section.especilidades{
+    padding: 40px 4%;
+}
+section.especilidades .especialidade-box{
+    color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+}
+.especilidades .especialidade-box:hover{
+    box-shadow: 0px 0px 6px #ffffff9c;
+    transform: scale(1.05);
+    transition: all 0.4s ease;
+}
+section.especilidades .especialidade-box span{
+    font-size: 4rem;
+}
+section.especilidades .especialidade-box .list-verde{
+    color: #23f927;
+    font-size: 18px;
+    font-weight: 100;    
+}
+section.especilidades .especialidade-box p{
+    margin-top: 1rem;
+}
+section.especilidades .especialidade-box h3{
+    margin: 15px 0;
+    font-size: 2rem;
+}
+/*Apresentação Pedro*/
+section.sobre{
+    padding: 80px 4%;
+}
+section.sobre .apresenatcao h2{
+    font-size: 2.5rem;
+    line-height: 40px;
+    margin-bottom: 40px;
+}
+section.sobre .apresenatcao{
+    color: #fff;
+}
+section.sobre .flex{
+    align-items: center;
+    gap: 2rem;
+}
+section.sobre .apresenatcao p{
+    margin: 15px 0;
+    text-align: justify;
+}
+.apresenatcao .btn-socail button{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    padding: 10px 0;
+    font-size: 2rem;
+    margin: 10px 1rem;
+    color:#fff;
+    border: none;
+    background-color: #23f927;
+    border-radius: 90%;
+}
+.img-sobre img{
+    width: 100%;
+    border-radius: 20px;
+}
+/*Projectos web*/
+section.portufolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #f5f5f560;
+}
+section.portufolio h2{
+    margin-bottom: 3rem;
+}
+section.portufolio .flex{
+    justify-content: space-around;
+}
+.img-projeto{
+    width: 360px;
+    height: 460px;
+    background-size: cover;
+    background-position: 100% 0;
+    transition: 20s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+}
+.img-projeto:hover{
+    background-position: 100% 100%;
+}
+.img-projeto .descricao{
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 40px;
+    width: 100%;
+    height: 100%;
+    background-color: #040d20cd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    opacity: 0;
+    transition: all .6s ease;
+    flex-direction: column;
+}
+.img-projeto .descricao:hover{
+    opacity: 1;
+}
+/*FORMULARIO CONTATO*/
+section.formulario{
+    padding: 80px 4%;
+}
+section.formulario h2{
+    margin-bottom: 2rem;
+}
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+form input , textarea{
+    width: 100%;
+    background-color: #060d3596;
+    border: none;
+    outline: none;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+}
+form, textarea{
+    resize: none;
+}
+form .enviar input:hover{
+    box-shadow: 0 0 20px 10px #2ff83253;
+    color: #fff;
+    transform: scale(1.05);
+}
+form .enviar input{
+    transition: all .4s ease;
+    margin-top: 3rem;
+    width: 300px;
+    padding: 10px 40px;
+    font-size: 12px;
+    font-weight: 800;
+    background-color: #23f927;
+    border-radius: 40px;
+    border: none;
+    color: #fff;
+}
+form .enviar{
+    text-align: center;
+}
+/*rodape*/
+footer.rodap{
+    padding: 80px 4%;
+}
+.rodap .flex{
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+.rodap .menu ul li{
+    float: left;
+    margin: 0 15px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.rodap .menu ul li a{
+    color: #fff;
+}
+.rodap .btn-socail  a i{
+    color: #fff;
+    margin: 0 20px;
+}
+.rodap .btn-socail i {
+    background-color: #23f927;
+    width: 350px;
+    margin: 0 auto;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 1rem 1rem;
+}
+.rodap .logo span{
+    padding: 0 auto;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*none meno desktop*/
+.lateral-none{
+    display: none;
+}
+
+@media screen and (max-width: 600px) {
+    /*Cabesalho*/
+    .menu-naber , .btn-contato{
+        display: none;
+    }
+    .lateral-none{
+        display: block;
+    }
+
+    .flex{
+        flex-direction: column-reverse;
+    }
+    /*topo do site*/
+    section.txt-top-site h1{
+        font-size: 30px;
+    }
+    section.top-do-site{
+        padding: 20px 8%;
+    }
+    .top-do-site .img-top-site img{
+        width: 100%;
+    }
+    .img-sobre img{
+        padding: 0 15px;
+    }
+    .especilidades h2{
+        font-size: 33px;
+    }
+    .apresenatcao h2{
+        font-size: 34px;
+    }
+    /*clicar btn*/
+    .menu-mobel.abrir-menu{
+        width: 70%;
+    }
+    .menu-mobel.abrir-menu ~ .overlu-menu{
+        display: block;
+    }
+    /*menu mobale*/
+    .menu-mobel{
+        background-color: #000000;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 9999;
+        width: 0%;
+        overflow: hidden;
+        transition: .4s all ease;
+    }
+    .menu-mobel nav ul{
+        text-align: right;
+    }
+    .menu-mobel nav ul li a{
+        font-size: 20px;
+        font-weight: 900;
+        padding: 20px 4%;
+        color: #fff;
+        display: block;
+    }
+    .menu-mobel nav ul li a:hover{
+        background-color: #23f927;
+    }
+    .menu-mobel .cheichar-menu i{
+        color: #23f927;
+        font-size: 30px;
+    }
+    .menu-mobel .cheichar-menu{
+        padding: 20px 5%;
+    }
+    /*abrir menu lateral*/
+    .abrir-menu-lateral i{
+        color: #23f927;
+        font-size: 30px;
+    }
+    .overlu-menu{
+        background-color: #000000a4;
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 8888;
+        display: none;
+        
+    }
+}
